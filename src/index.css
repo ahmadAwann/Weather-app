@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+
+/* Apply scrollbar styles only to .custom-scroll */
+.custom-scroll::-webkit-scrollbar {
+  height: 4px;
+}
+
+
+.custom-scroll::-webkit-scrollbar-thumb {
+  background: gray;
+  border-radius: 9999px;
+  cursor:grab;
+}
+
+.custom-scroll-2::-webkit-scrollbar {
+  /* height: 1px; */
+  width: 4px;
+}
+.custom-scroll-2::-webkit-scrollbar-thumb {
+  background: gray;
+  border-radius: 9999px;
+  cursor:grab;
+}
+
+.search-btn:hover{
+  cursor: pointer;
+  opacity: 0.8;
+}
